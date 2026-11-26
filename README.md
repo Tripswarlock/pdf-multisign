@@ -247,12 +247,4 @@ docs/             скриншоты (Windows и Astra)
 resources/        иконка PNG/ICO
 ```
 
-## Лицензии
-
-Код приложения — MIT. Qt/PySide6 — LGPL-3.0, PyMuPDF — AGPL-3.0 (используется
-только для предпросмотра и рендера страниц), pypdf — BSD-3-Clause, pywin32 —
-PSF, asn1crypto — MIT, gostcrypto — MIT. CryptoPro CSP не входит в поставку и
-лицензируется отдельно.
-
-
 
